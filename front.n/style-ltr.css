@@ -1,0 +1,86 @@
+/* Auto-generated LTR overrides for English mode. Loaded after style.css. Applies only when <html dir="ltr">. */
+
+html[dir="ltr"] body{direction:ltr;text-align:left}
+html[dir="ltr"] .main-header .header-container, html[dir="ltr"] .nav-links{direction:ltr}
+html[dir="ltr"] .nav-btn.prev{left:15px;right:auto}
+html[dir="ltr"] .nav-btn.next{right:15px;left:auto}
+html[dir="ltr"] .rx-banner .promo-text{padding-right:10px;padding-left:0}
+html[dir="ltr"] .page-title{text-align:left}
+html[dir="ltr"] .categories-section{text-align:left}
+html[dir="ltr"] .prev-btn{right:-15px;left:auto}
+html[dir="ltr"] .next-btn{left:-15px;right:auto}
+html[dir="ltr"] .sub-category-list{padding-left:10px;padding-right:0}
+html[dir="ltr"] .sidebar-link:hover{padding-left:20px;padding-right:0}
+html[dir="ltr"] .prescription-badge{left:10px;right:auto}
+html[dir="ltr"] .dropdown-menu{left:0;right:auto;border-radius:0 0 8px 8px}
+html[dir="ltr"] .dropdown-menu li a:hover{padding-left:25px;padding-right:0}
+html[dir="ltr"] .breadcrumb{text-align:left}
+html[dir="ltr"] .section-title{text-align:left}
+html[dir="ltr"] .card-img{right:0;left:auto}
+html[dir="ltr"] .shop-btn,html[dir="ltr"] .black-btn{right:50%;left:auto}
+html[dir="ltr"] .offers-section .prev-btn{left:-22px;right:auto}
+html[dir="ltr"] .offers-section  .next-btn{right:-22px;left:auto}
+html[dir="ltr"] .modal-overlay{right:0;left:auto}
+html[dir="ltr"] .close-modal{left:15px;right:auto}
+html[dir="ltr"] .modal-details-container{border-left:1px solid #eee;border-right:0}
+html[dir="ltr"] .modal-info-item a{margin-left:5px;margin-right:0}
+@media (max-width: 768px){html[dir="ltr"] .modal-details-container{border-left:none;border-right:0}}
+html[dir="ltr"] .products-header h2 span{margin-left:5px;margin-right:0}
+html[dir="ltr"] .n-prev-btn{left:-20px;right:auto}
+html[dir="ltr"] .n-next-btn{right:-20px;left:auto}
+@media (max-width: 768px){html[dir="ltr"] .banner-text{left:5%;right:auto}}
+html[dir="ltr"] .nivea-page-header{text-align:left}
+html[dir="ltr"] .nivea-page-title-box{text-align:left}
+html[dir="ltr"] .category-name-text::before{margin-right:10px;margin-left:0}
+@media (max-width: 768px){html[dir="ltr"] .close-modal{right:15px !important;left:auto}}
+@media (max-height: 500px) and (orientation: landscape){html[dir="ltr"] .modal-img-container{border-right:1px solid #eee !important;border-left:0}}
+html[dir="ltr"] .active-nav-item,html[dir="ltr"] .dropdown-menu .active-nav-item,html[dir="ltr"] .dropdown-menu a.active-nav-item,html[dir="ltr"] .dropdown-menu li.active-nav-item{border-left:4px solid #2e7d32 !important;border-right:0}
+html[dir="ltr"] section#banner-products-slider[data-section-id="ads-45"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-17"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-17"] .card-bottom-label{right:6px;left:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-17"] .owl-nav .owl-prev{left:-12px;right:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-17"] .owl-nav .owl-next{right:-12px;left:auto}
+html[dir="ltr"] section#banner-products-slider[data-section-id="ads-48"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] section#banner-products-slider[data-section-id="ads-48"] .owl-nav .owl-prev{left:-12px;right:auto}
+html[dir="ltr"] section#banner-products-slider[data-section-id="ads-48"] .owl-nav .owl-next{right:-12px;left:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-17"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] section#banner-products-slider[data-section-id="ads-48"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-20"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-20"] .owl-nav .owl-prev{left:-12px;right:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-20"] .owl-nav .owl-next{right:-12px;left:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-18"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-18"] .owl-nav .owl-prev{left:-12px;right:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-18"] .owl-nav .owl-next{right:-12px;left:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-19"] .owl-item{margin-right:0 !important;margin-left:0}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-19"] .owl-nav .owl-prev{left:-12px;right:auto}
+html[dir="ltr"] .product-slider-wrapper[data-section-id="ads-19"] .owl-nav .owl-next{right:-12px;left:auto}
+html[dir="ltr"] .close-modal{right:20px;left:auto}
+@media (max-width: 576px){html[dir="ltr"] .product-grid{padding-left:12px;padding-right:12px}}
+html[dir="ltr"] .cart-count{margin-left:5px;margin-right:0}
+html[dir="ltr"] .cart-message{left:20px;right:auto}
+html[dir="ltr"] .cart-close{right:14px;left:auto}
+html[dir="ltr"] .rx-close{right:14px;left:auto}
+html[dir="ltr"] .auth-close{right:14px;left:auto}
+html[dir="ltr"] .auth-back{margin-left:8px;margin-right:0}
+html[dir="ltr"] .to-top{right:20px;left:auto}
+@media (max-width: 576px){html[dir="ltr"] .to-top{right:14px;left:auto}}
+html[dir="ltr"] .chefaa-stat-item:not(:last-child)::after{right:0;left:auto}
+html[dir="ltr"] .chefaa-live-badge{left:-15px;right:auto}
+html[dir="ltr"] .careplus-section-title{text-align:left}
+html[dir="ltr"] .store-btn i{margin-right:10px;margin-left:0}
+html[dir="ltr"] .btn-text{text-align:left}
+html[dir="ltr"] .chatbot-popup{left:25px;right:auto}
+html[dir="ltr"] .chatbot-header #close-chatbot{margin-left:-10px;margin-right:0}
+html[dir="ltr"] .chat-body .bot-message .message-text{border-bottom-right-radius:3px;border-bottom-left-radius:0}
+html[dir="ltr"] .chat-body .user-message .message-text{border-bottom-left-radius:3px;border-bottom-right-radius:0}
+html[dir="ltr"] .chatbot-launcher{left:25px;right:auto}
+html[dir="ltr"] .medicine-suggestions{left:16px;right:16px}
+html[dir="ltr"] .suggestion-item{text-align:left}
+@media (max-width: 600px){html[dir="ltr"] .chatbot-popup{left:12px;right:auto}
+html[dir="ltr"] .chatbot-launcher{left:15px;right:auto}}
+html[dir="ltr"] .quick-questions{padding-left:45px;padding-right:0}
+@media (max-width: 992px){html[dir="ltr"] .dropdown-menu{right:10px;left:10px}}
+@media (max-width: 480px){html[dir="ltr"] .chatbot-popup{left:10px;right:10px}}
+
+/* keep the brand reading "CARE PLUS" in LTR (markup order is PLUS, CARE) */
+html[dir="ltr"] .logo-link .logo-text{direction:rtl}

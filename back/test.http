@@ -1,0 +1,112 @@
+@host = http://localhost:5000/api
+
+###############################################################
+# خطوات التجربة (اضغط Send Request فوق كل طلب بالترتيب)
+# 1) نفّذ طلب رقم 0 (تسجيل الحساب)
+# 2) في الترمينال اكتب:  npm run make-admin -- admin@a.com
+# 3) كمّل من طلب رقم 1 لحد الآخر
+###############################################################
+
+### 0) تسجيل حساب
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{"name":"Admin","email":"admin@a.com","password":"123456"}
+
+### 1) تسجيل دخول (بعد ما تعمله Admin)
+# @name login
+POST {{host}}/auth/login
+Content-Type: application/json
+
+{"email":"admin@a.com","password":"123456"}
+
+### 2) إضافة قسم
+# @name cat
+POST {{host}}/categories
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"name":"مسكنات"}
+
+### 3) إضافة منتج
+# @name prod
+POST {{host}}/products
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"name":"Panadol","category":"{{cat.response.body._id}}","price":50,"stock":100}
+
+### 4) عرض المنتجات
+GET {{host}}/products
+
+### 5) تعديل السعر (المتوقع: price = 60)
+PATCH {{host}}/products/{{prod.response.body._id}}/price
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"price":60}
+
+### 6) تعديل المخزون (المتوقع: stock = 95)
+PATCH {{host}}/products/{{prod.response.body._id}}/stock
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"change":-5}
+
+### 7) تقرير المخزون القليل
+GET {{host}}/products/reports/low-stock?threshold=100
+Authorization: Bearer {{login.response.body.token}}
+
+### 8) إضافة للسلة
+POST {{host}}/cart/items
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"productId":"{{prod.response.body._id}}","quantity":2}
+
+### 9) عرض السلة (المتوقع: total = 120)
+GET {{host}}/cart
+Authorization: Bearer {{login.response.body.token}}
+
+### 10) عمل طلب (المتوقع: 201 و invoiceNumber)
+# @name order
+POST {{host}}/orders
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"address":"Giza, Egypt","phone":"01000000000"}
+
+### 11) الفاتورة
+GET {{host}}/orders/{{order.response.body._id}}/invoice
+Authorization: Bearer {{login.response.body.token}}
+
+### 12) تحديث حالة الطلب (المتوقع: Confirmed)
+PATCH {{host}}/orders/{{order.response.body._id}}/status
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"status":"Confirmed"}
+
+### 13) كل الطلبات (للصيدلي/الأدمن)
+GET {{host}}/orders
+Authorization: Bearer {{login.response.body.token}}
+
+### 14) رفع روشتة (بيستخدم الصورة اللي في test-files/rx.png)
+# @name rx
+POST {{host}}/prescriptions
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: multipart/form-data; boundary=X
+
+--X
+Content-Disposition: form-data; name="file"; filename="rx.png"
+Content-Type: image/png
+
+< ./test-files/rx.png
+--X--
+
+### 15) مراجعة الروشتة (المتوقع: Approved)
+PATCH {{host}}/prescriptions/{{rx.response.body._id}}/review
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{"status":"Approved","note":"OK"}

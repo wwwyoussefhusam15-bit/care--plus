@@ -1,0 +1,11 @@
+{
+  "name": "careplus",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm --prefix back install",
+    "start": "npm --prefix back start",
+    "dev": "npm --prefix back run dev",
+    "test": "npm --prefix back test"
+  }
+}
